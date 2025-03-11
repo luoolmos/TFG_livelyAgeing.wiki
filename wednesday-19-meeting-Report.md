@@ -24,27 +24,32 @@ The optimal solution is to use Samsung Health as an intermediary, following this
 
 ### **Available Data**
 
-| **[FitBit API](https://dev.fitbit.com/build/reference/web-api/)**                           | **Samsung** | **Garmin** |
-|------------------------------------------|------------|------------|
-| Active Zone Minutes Time Series          |            |            |
-| Activity and Activity Time Series        |            |            |
-| Body and Body Time Series                |            |            |
-| Breathing Rate                           |            |            |
-| Cardio Fitness Score (VO2 Max)           |            |            |
-| Devices                                  |            |            |
-| Electrocardiogram                        |            |            |
-| Friends                                  |            |            |
-| Heart Rate Time Series                   |            |            |
-| Heart Rate Variability                   |            |            |
-| Intraday                                 |            |            |
-| Irregular Rhythm Notifications           |            |            |
-| Nutrition and Nutrition Time Series      |            |            |
-| Sleep                                    |            |            |
-| SpO2                                     |            |            |
-| Subscription                             |            |            |
-| Temperature                              |            |            |
-| User                                     |            |            |
+"With Health Connect, sync your favorite health & fitness apps to Fitbit. See all your activity data in the 'You' tab of the Fitbit app.
 
+Surface data from other apps including Steps, Energy burned, Floors climbed, Exercise and Distance in the ‘Today’ tab of the Fitbit app by verifyinging its on in your settings."
+
+
+[Data](https://developer.samsung.com/health/blog/en/accessing-samsung-health-data-through-health-connect?utm_source=chatgpt.com)that can be synchronized between Samsung Health and Health Connect.
+All steps 
+Blood glucose
+Blood oxygen
+Blood pressure 
+Exercise, session
+Exercise, calories
+Exercise, distance
+Exercise, heart rate
+Exercise, power
+Exercise, speed
+Exercise, VO2max
+Heart rate
+Nutrition
+Sleep sessionSleep stage
+Weight
+Weight, body fat 
+Weight, basial metabolic rate
+Weight, height
+
+The Samsung Health’s activity tracker data are not synchronized with Health Connect.
 
 ---
 
@@ -71,9 +76,10 @@ The suggested data flow for Garmin is as follows:
   - Sleep
   - Heart Rate
 - A SIM card is **not required** for using the Garmin Connect app.
-- Internet connectivity (Wi-Fi or mobile data) is necessary to synchronize data between the Garmin device and the Garmin Connect app. [[Garmin Support](https://support.garmin.com/es-ES/?faq=HbqxxbiBGA3mDhlLX4GUw8&utm_source=chatgpt.com)](https://support.garmin.com/es-ES/?faq=HbqxxbiBGA3mDhlLX4GUw8&utm_source=chatgpt.com)
-- GPS on Garmin devices functions independently and does not require mobile data to record activities. Workouts using GPS can be recorded without Wi-Fi or cellular service. [[Reddit](https://www.reddit.com/r/Garmin/comments/10ra1at/do_i_need_mobile_data_for_gps/?tl=es-es&utm_source=chatgpt.com)](https://www.reddit.com/r/Garmin/comments/10ra1at/do_i_need_mobile_data_for_gps/?tl=es-es&utm_source=chatgpt.com)
+- Internet connectivity (Wi-Fi or mobile data) is necessary to synchronize data between the Garmin device and the Garmin Connect app. [Garmin Support](https://support.garmin.com/es-ES/?faq=HbqxxbiBGA3mDhlLX4GUw8&utm_source=chatgpt.com)
+- GPS on Garmin devices functions independently and does not require mobile data to record activities. Workouts using GPS can be recorded without Wi-Fi or cellular service. [Reddit](https://www.reddit.com/r/Garmin/comments/10ra1at/do_i_need_mobile_data_for_gps/?tl=es-es&utm_source=chatgpt.com)
 
----
 
-This report summarizes the current findings and proposed data integration methods for Samsung and Garmin devices. Further confirmation on specific data points and responses from Garmin support will enhance the accuracy of this report.
+### **Available Data**
+
+Using Health Sync only the steps, activities, sleep and weight could be shared with the FitBit app.
