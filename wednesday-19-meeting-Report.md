@@ -24,6 +24,26 @@ The optimal solution is to use Samsung Health as an intermediary, following this
 
 ### **Available Data**
 
+| **[FitBit API](https://dev.fitbit.com/build/reference/web-api/)**                           | **Samsung** | **Garmin** |
+|------------------------------------------|------------|------------|
+| Active Zone Minutes Time Series          |            |            |
+| Activity and Activity Time Series        |            |            |
+| Body and Body Time Series                |            |            |
+| Breathing Rate                           |            |            |
+| Cardio Fitness Score (VO2 Max)           |            |            |
+| Devices                                  |            |            |
+| Electrocardiogram                        |            |            |
+| Friends                                  |            |            |
+| Heart Rate Time Series                   |            |            |
+| Heart Rate Variability                   |            |            |
+| Intraday                                 |            |            |
+| Irregular Rhythm Notifications           |            |            |
+| Nutrition and Nutrition Time Series      |            |            |
+| Sleep                                    |            |            |
+| SpO2                                     |            |            |
+| Subscription                             |            |            |
+| Temperature                              |            |            |
+| User                                     |            |            |
 
 
 ---
