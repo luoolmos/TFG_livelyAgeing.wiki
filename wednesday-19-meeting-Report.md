@@ -29,25 +29,25 @@ The optimal solution is to use Samsung Health as an intermediary, following this
 Surface data from other apps including Steps, Energy burned, Floors climbed, Exercise and Distance in the ‘Today’ tab of the Fitbit app by verifyinging its on in your settings."
 
 
-[Data](https://developer.samsung.com/health/blog/en/accessing-samsung-health-data-through-health-connect?utm_source=chatgpt.com)that can be synchronized between Samsung Health and Health Connect.
-All steps 
-Blood glucose
-Blood oxygen
-Blood pressure 
-Exercise, session
-Exercise, calories
-Exercise, distance
-Exercise, heart rate
-Exercise, power
-Exercise, speed
-Exercise, VO2max
-Heart rate
-Nutrition
-Sleep sessionSleep stage
-Weight
-Weight, body fat 
-Weight, basial metabolic rate
-Weight, height
+[Data](https://developer.samsung.com/health/blog/en/accessing-samsung-health-data-through-health-connect?utm_source=chatgpt.com) that can be synchronized between Samsung Health and Health Connect.
+> All steps 
+> Blood glucose
+> Blood oxygen
+> Blood pressure 
+> Exercise, session
+> Exercise, calories
+> Exercise, distance
+> Exercise, heart rate
+> Exercise, power
+> Exercise, speed
+> Exercise, VO2max
+> Heart rate
+> Nutrition
+> Sleep sessionSleep stage
+> Weight
+> Weight, body fat 
+> Weight, basial metabolic rate
+> Weight, height
 
 The Samsung Health’s activity tracker data are not synchronized with Health Connect.
 
