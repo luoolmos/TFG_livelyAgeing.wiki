@@ -1,4 +1,4 @@
-Primer Draft of the DB design.
+First Draft of the DB design.
 
 
 [db_draft1](https://excalidraw.com/#json=afluPxB7qdEMkHf30tkjW,rdsYYC0iKWs71VO2lvUc_g)
