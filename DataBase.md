@@ -1,4 +1,4 @@
-** 1. The features to have into account: **
+**1. The features to have into account:**
 * Real.time information.
 * Big amount of data.
 * Big number of insertions.
@@ -68,8 +68,4 @@ After a thorough evaluation, **TimescaleDB** was selected for the following reas
 - **AWS Deployment:** TimescaleDB can be deployed on AWS using EC2, Timescale Cloud (managed service), or Kubernetes (EKS).
 - **Cost Efficiency:** The open-source version is free to use, with optional upgrades for advanced features.
 - **Optimization:** Compression and retention policies will be utilized to optimize storage and performance.
-
----
-
-This report provides a comprehensive overview of the decision-making process and outlines why TimescaleDB is the optimal solution for the given data management needs.
 
